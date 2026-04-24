@@ -182,81 +182,7 @@
 	</div>
 
 	<div class="products-grid">
-	<?php
-	$products = [
-			[
-					'cat' => 'bouquet',
-					'tag' => '人気 No.1',
-					'name' => 'Pure White Bouquet',
-					'desc' => '白バラと季節の白い花々で束ねた、清楚で上品なブーケ。贈り物に最適。',
-					'price' => '¥8,800〜',
-					'c1' => '#F0E8DF',
-					'c2' => '#E8D8C8',
-					'pc' => '#D4A5A5'
-			],
-			[
-					'cat' => 'bouquet',
-					'tag' => 'おすすめ',
-					'name' => 'Blush Romance',
-					'desc' => 'ピンク系の花々を集めた、ロマンティックで華やかなブーケ。',
-					'price' => '¥9,500〜',
-					'c1' => '#E8C4C4',
-					'c2' => '#D4A5A5',
-					'pc' => '#B87878'
-			],
-			[
-					'cat' => 'arrangement',
-					'tag' => '',
-					'name' => 'Table Floral Art',
-					'desc' => '空間を彩るテーブルアレンジメント。自宅やオフィスのインテリアに。',
-					'price' => '¥12,000〜',
-					'c1' => '#C9E0C4',
-					'c2' => '#8A9E85',
-					'pc' => '#5C7357'
-			],
-			[
-					'cat' => 'preserved',
-					'tag' => '長く楽しめる',
-					'name' => 'Preserved Collection',
-					'desc' => '枯れない花。特別な記念日の花を長く手元に置きたい方へ。',
-					'price' => '¥15,000〜',
-					'c1' => '#E8D8C8',
-					'c2' => '#C9A96E',
-					'pc' => '#A07840'
-			],
-			[
-					'cat' => 'seasonal',
-					'tag' => '季節限定',
-					'name' => 'Seasonal Garden',
-					'desc' => '今の季節にしかない花を使ったスペシャルアレンジ。限定販売。',
-					'price' => '¥11,000〜',
-					'c1' => '#D4E8D4',
-					'c2' => '#B5C9B0',
-					'pc' => '#5C7357'
-			],
-			[
-					'cat' => 'bouquet',
-					'tag' => '',
-					'name' => 'Sunshine Bouquet',
-					'desc' => 'ひまわりをメインに、明るく元気な印象のブーケ。お祝いに。',
-					'price' => '¥7,500〜',
-					'c1' => '#F5E8B0',
-					'c2' => '#C9A96E',
-					'pc' => '#A07840'
-			]
-	];
-	$delays = [
-			'',
-			'reveal-delay-1',
-			'reveal-delay-2',
-			'',
-			'reveal-delay-1',
-			'reveal-delay-2'
-	];
-	foreach ( $products as $i => $p ) :
-		$delay = $delays [$i];
-		$id = 'svg_p' . $i;
-		?>
+
 	<article class="product-card reveal <?=$delay?>" data-category="<?=$p ['cat']?>">
 		<div class="product-img-wrap">
 		<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 530" class="placeholder-svg" aria-label="<?=htmlspecialchars ( $p ['name'] )?>">
@@ -294,10 +220,7 @@
 		</div>
 		</div>
 	</article>
-	<?php
-	endforeach
-	;
-	?>
+
 	</div>
 </div>
 </section>
