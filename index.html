@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="FLEUR — 東京・表参道のフラワーショップ。季節の花々で日常に彩りを。ブーケ・ウェディング・フラワーレッスン。" />
+<title>FLEUR — Botanical Flower Studio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<div class="cursor" aria-hidden="true"></div>
+<div class="cursor-ring" aria-hidden="true"></div>
+<div class="mobile-overlay" aria-hidden="true"></div>
+
+<!-- Mobile Menu -->
+<nav class="mobile-menu" aria-label="モバイルメニュー" style="display: none;" >
+<button class="mobile-menu-close" aria-label="閉じる">✕</button>
+<ul class="mobile-nav-links">
+	<li><a href="#about">About</a></li>
+	<li><a href="#products">Products</a></li>
+	<li><a href="#services">Services</a></li>
+	<li><a href="#testimonials">Reviews</a></li>
+	<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<!-- Main Navigation -->
+<nav aria-label="メインナビゲーション">
+<a href="#" class="nav-logo">FLEUR<span>.</span></a>
+<ul class="nav-links">
+	<li><a href="#about">About</a></li>
+	<li><a href="#products">Products</a></li>
+	<li><a href="#services">Services</a></li>
+	<li><a href="#testimonials">Reviews</a></li>
+	<li><a href="#contact" class="nav-cta">お問い合わせ</a></li>
+</ul>
+<button class="hamburger" aria-label="メニューを開く" aria-expanded="false">
+	<span></span><span></span><span></span>
+</button>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+<div class="hero-left">
+	<div class="hero-eyebrow">Since 2012 — Tokyo, Omotesando</div>
+	<h1 class="hero-title">
+	花が語る<br>
+	<em>あなたの気持ち</em><br>
+	を届けます
+	</h1>
+	<p class="hero-desc">
+	自然の美しさをそのままに、唯一無二の花束を。<br>
+	特別な瞬間をより輝かせるために、FLEUR は<br>
+	丁寧に花を選び、想いを形にします。
+	</p>
+	<div class="hero-buttons">
+	<a href="#products" class="btn-primary">
+		<span>コレクションを見る</span>
+		<svg width="16" height="8" viewBox="0 0 16 8" fill="none"><path d="M0 4h14M10 1l4 3-4 3" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+	</a>
+	<a href="#contact" class="btn-secondary">ご注文はこちら</a>
+	</div>
+	<div class="hero-scroll">
+	<div class="scroll-line"></div>
+	<span>Scroll</span>
+	</div>
+</div>
+
+<div class="hero-right">
+	<div class="hero-image-wrap">
+	<?php
+	// 実際の画像がある場合は img タグに差し替えてください
+	// 例: <img src="images/hero.jpg" alt="ブーケ" />
+	?>
+	<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900" class="placeholder-svg" aria-label="ヒーロー画像プレースホルダー">
+		<defs>
+		<linearGradient id="hg" x1="0" y1="0" x2="1" y2="1">
+			<stop offset="0%" stop-color="#D4C5B5"/>
+			<stop offset="100%" stop-color="#8A9E85"/>
+		</linearGradient>
+		</defs>
+		<rect width="800" height="900" fill="url(#hg)"/>
+		<rect x="390" y="310" width="8" height="400" rx="4" fill="#5C7357" opacity=".7"/>
+		<rect x="360" y="490" width="65" height="6" rx="3" fill="#5C7357" opacity=".5" transform="rotate(-32 360 490)"/>
+		<ellipse cx="394" cy="250" rx="36" ry="58" fill="#F0E8DF" opacity=".95" transform="rotate(-20 394 250)"/>
+		<ellipse cx="394" cy="250" rx="36" ry="58" fill="#F0E8DF" opacity=".95" transform="rotate(20 394 250)"/>
+		<ellipse cx="394" cy="250" rx="36" ry="58" fill="#EDE0D4" opacity=".9" transform="rotate(60 394 250)"/>
+		<ellipse cx="394" cy="250" rx="36" ry="58" fill="#EDE0D4" opacity=".9" transform="rotate(-60 394 250)"/>
+		<ellipse cx="394" cy="250" rx="36" ry="58" fill="#E8D8C8" opacity=".85" transform="rotate(100 394 250)"/>
+		<ellipse cx="394" cy="250" rx="36" ry="58" fill="#E8D8C8" opacity=".85" transform="rotate(-100 394 250)"/>
+		<circle cx="394" cy="260" r="26" fill="#C9A96E" opacity=".55"/>
+		<circle cx="394" cy="260" r="16" fill="#D4A5A5" opacity=".65"/>
+		<ellipse cx="332" cy="590" rx="48" ry="16" fill="#8A9E85" opacity=".55" transform="rotate(-38 332 590)"/>
+		<ellipse cx="462" cy="630" rx="48" ry="16" fill="#8A9E85" opacity=".48" transform="rotate(38 462 630)"/>
+		<text x="394" y="820" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="rgba(255,255,255,0.45)" letter-spacing="5">HERO IMAGE</text>
+		<text x="394" y="846" text-anchor="middle" font-family="Georgia,serif" font-size="12" fill="rgba(255,255,255,0.3)" letter-spacing="1">images/hero.jpg に差し替え</text>
+	</svg>
+	</div>
+	<div class="hero-badge">
+	<div class="hero-badge-num" data-count="2400" data-suffix="+">0+</div>
+	<div class="hero-badge-text">Bouquets Created</div>
+	</div>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+<div class="about-inner">
+	<div class="about-images reveal">
+	<svg class="about-img-main placeholder-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 460" aria-label="アレンジメント画像">
+		<defs><linearGradient id="ag1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#C9B8A8"/><stop offset="100%" stop-color="#8A9E85"/></linearGradient></defs>
+		<rect width="700" height="460" fill="url(#ag1)"/>
+		<ellipse cx="350" cy="200" rx="120" ry="90" fill="#F0E8DF" opacity=".5"/>
+		<ellipse cx="280" cy="220" rx="70" ry="50" fill="#D4A5A5" opacity=".45" transform="rotate(-20 280 220)"/>
+		<ellipse cx="420" cy="190" rx="70" ry="50" fill="#E8D8C8" opacity=".45" transform="rotate(15 420 190)"/>
+		<rect x="340" y="280" width="6" height="100" rx="3" fill="#5C7357" opacity=".6"/>
+		<text x="350" y="420" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="rgba(255,255,255,0.4)" letter-spacing="3">images/about1.jpg</text>
+	</svg>
+	<svg class="about-img-sub placeholder-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 280" aria-label="店内画像">
+		<defs><linearGradient id="ag2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#B5C9B0"/><stop offset="100%" stop-color="#6B6560"/></linearGradient></defs>
+		<rect width="500" height="280" fill="url(#ag2)"/>
+		<ellipse cx="250" cy="120" rx="80" ry="60" fill="#F7F3EE" opacity=".35"/>
+		<rect x="244" y="160" width="5" height="70" rx="2.5" fill="#5C7357" opacity=".6"/>
+		<text x="250" y="260" text-anchor="middle" font-family="Georgia,serif" font-size="13" fill="rgba(255,255,255,0.4)" letter-spacing="3">images/about2.jpg</text>
+	</svg>
+	</div>
+
+	<div class="about-text">
+	<p class="section-label reveal">Our Story</p>
+	<h2 class="section-title reveal reveal-delay-1">花と共に<br><em>12年の歩み</em></h2>
+	<p class="about-body reveal reveal-delay-2">
+		FLEUR は 2012 年、東京・表参道の小さなアトリエから始まりました。
+		「花は言葉よりも雄弁に語る」という信念のもと、
+		国内外から厳選した花材を使い、一つひとつ丁寧に作り上げています。
+	</p>
+	<p class="about-body reveal reveal-delay-3">
+		ウェディングからコーポレートギフト、日常のちょっとしたプレゼントまで、
+		あらゆる場面で「心が動く」花を提供しています。
+		私たちの花は、あなたの大切な瞬間に寄り添います。
+	</p>
+	<div class="about-stats reveal reveal-delay-2">
+		<div class="stat-item">
+		<div class="stat-num" data-count="2400" data-suffix="+">0</div>
+		<div class="stat-label">ブーケ制作数</div>
+		</div>
+		<div class="stat-item">
+		<div class="stat-num" data-count="340" data-suffix="+">0</div>
+		<div class="stat-label">婚礼装花実績</div>
+		</div>
+		<div class="stat-item">
+		<div class="stat-num" data-count="12" data-suffix="年">0</div>
+		<div class="stat-label">の経験</div>
+		</div>
+	</div>
+	</div>
+</div>
+</section>
+
+<!-- PRODUCTS -->
+<section id="products">
+<div class="products-inner">
+	<div class="products-header">
+	<div class="products-header-left">
+		<p class="section-label reveal">Our Collection</p>
+		<h2 class="section-title reveal reveal-delay-1">季節の花を<br><em>あなたのもとへ</em></h2>
+		<div class="category-filter reveal reveal-delay-2">
+		<button class="filter-btn active" data-filter="all">すべて</button>
+		<button class="filter-btn" data-filter="bouquet">ブーケ</button>
+		<button class="filter-btn" data-filter="arrangement">アレンジ</button>
+		<button class="filter-btn" data-filter="preserved">プリザーブド</button>
+		<button class="filter-btn" data-filter="seasonal">季節限定</button>
+		</div>
+	</div>
+	<div class="products-header-right reveal reveal-delay-3">
+		すべての花材は入荷当日に使用。<br>
+		季節と市場の状況によって変わる<br>
+		旬の花を厳選してご提供します。
+	</div>
+	</div>
+
+	<div class="products-grid">
+	<?php
+	$products = [
+			[
+					'cat' => 'bouquet',
+					'tag' => '人気 No.1',
+					'name' => 'Pure White Bouquet',
+					'desc' => '白バラと季節の白い花々で束ねた、清楚で上品なブーケ。贈り物に最適。',
+					'price' => '¥8,800〜',
+					'c1' => '#F0E8DF',
+					'c2' => '#E8D8C8',
+					'pc' => '#D4A5A5'
+			],
+			[
+					'cat' => 'bouquet',
+					'tag' => 'おすすめ',
+					'name' => 'Blush Romance',
+					'desc' => 'ピンク系の花々を集めた、ロマンティックで華やかなブーケ。',
+					'price' => '¥9,500〜',
+					'c1' => '#E8C4C4',
+					'c2' => '#D4A5A5',
+					'pc' => '#B87878'
+			],
+			[
+					'cat' => 'arrangement',
+					'tag' => '',
+					'name' => 'Table Floral Art',
+					'desc' => '空間を彩るテーブルアレンジメント。自宅やオフィスのインテリアに。',
+					'price' => '¥12,000〜',
+					'c1' => '#C9E0C4',
+					'c2' => '#8A9E85',
+					'pc' => '#5C7357'
+			],
+			[
+					'cat' => 'preserved',
+					'tag' => '長く楽しめる',
+					'name' => 'Preserved Collection',
+					'desc' => '枯れない花。特別な記念日の花を長く手元に置きたい方へ。',
+					'price' => '¥15,000〜',
+					'c1' => '#E8D8C8',
+					'c2' => '#C9A96E',
+					'pc' => '#A07840'
+			],
+			[
+					'cat' => 'seasonal',
+					'tag' => '季節限定',
+					'name' => 'Seasonal Garden',
+					'desc' => '今の季節にしかない花を使ったスペシャルアレンジ。限定販売。',
+					'price' => '¥11,000〜',
+					'c1' => '#D4E8D4',
+					'c2' => '#B5C9B0',
+					'pc' => '#5C7357'
+			],
+			[
+					'cat' => 'bouquet',
+					'tag' => '',
+					'name' => 'Sunshine Bouquet',
+					'desc' => 'ひまわりをメインに、明るく元気な印象のブーケ。お祝いに。',
+					'price' => '¥7,500〜',
+					'c1' => '#F5E8B0',
+					'c2' => '#C9A96E',
+					'pc' => '#A07840'
+			]
+	];
+	$delays = [
+			'',
+			'reveal-delay-1',
+			'reveal-delay-2',
+			'',
+			'reveal-delay-1',
+			'reveal-delay-2'
+	];
+	foreach ( $products as $i => $p ) :
+		$delay = $delays [$i];
+		$id = 'svg_p' . $i;
+		?>
+	<article class="product-card reveal <?=$delay?>" data-category="<?=$p ['cat']?>">
+		<div class="product-img-wrap">
+		<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 530" class="placeholder-svg" aria-label="<?=htmlspecialchars ( $p ['name'] )?>">
+			<defs>
+			<linearGradient id="<?=$id?>" x1="0" y1="0" x2="1" y2="1">
+				<stop offset="0%" stop-color="<?=$p ['c1']?>"/>
+				<stop offset="100%" stop-color="<?=$p ['c2']?>"/>
+			</linearGradient>
+			</defs>
+			<rect width="400" height="530" fill="url(#<?=$id?>)"/>
+			<rect x="196" y="240" width="6" height="200" rx="3" fill="#5C7357" opacity=".6"/>
+			<ellipse cx="199" cy="185" rx="30" ry="48" fill="<?=$p ['pc']?>" opacity=".8" transform="rotate(-18 199 185)"/>
+			<ellipse cx="199" cy="185" rx="30" ry="48" fill="<?=$p ['pc']?>" opacity=".75" transform="rotate(18 199 185)"/>
+			<ellipse cx="199" cy="185" rx="30" ry="48" fill="<?=$p ['c1']?>" opacity=".9" transform="rotate(55 199 185)"/>
+			<ellipse cx="199" cy="185" rx="30" ry="48" fill="<?=$p ['c1']?>" opacity=".85" transform="rotate(-55 199 185)"/>
+			<circle cx="199" cy="195" r="22" fill="<?=$p ['pc']?>" opacity=".5"/>
+			<ellipse cx="155" cy="360" rx="38" ry="13" fill="#8A9E85" opacity=".5" transform="rotate(-35 155 360)"/>
+			<ellipse cx="244" cy="385" rx="38" ry="13" fill="#8A9E85" opacity=".45" transform="rotate(35 244 385)"/>
+		</svg>
+		<?php
+
+		if ($p ['tag']) :
+			?>
+		<span class="product-tag"><?=$p ['tag']?></span>
+		<?php endif;
+
+		?>
+		</div>
+		<div class="product-info">
+		<h3 class="product-name"><?=$p ['name']?></h3>
+		<p class="product-desc"><?=$p ['desc']?></p>
+		<div class="product-footer">
+			<span class="product-price"><?=$p ['price']?></span>
+			<a href="#contact" class="product-order">注文する →</a>
+		</div>
+		</div>
+	</article>
+	<?php
+	endforeach
+	;
+	?>
+	</div>
+</div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+<div class="services-inner">
+	<p class="section-label reveal">What We Offer</p>
+	<h2 class="section-title reveal reveal-delay-1">あなたの想いを<br><em>花で叶えます</em></h2>
+	<div class="services-grid">
+	<div class="service-card reveal">
+		<div class="service-num">01</div>
+		<div class="service-icon">💐</div>
+		<h3 class="service-name">ブーケ制作</h3>
+		<p class="service-desc">贈り物、記念日、プロポーズなど。ご予算やご要望に合わせてオーダーメイドで制作します。</p>
+	</div>
+	<div class="service-card reveal reveal-delay-1">
+		<div class="service-num">02</div>
+		<div class="service-icon">💒</div>
+		<h3 class="service-name">ウェディング</h3>
+		<p class="service-desc">ブライダルブーケから会場装花まで。お二人の世界観に寄り添ったトータルコーディネート。</p>
+	</div>
+	<div class="service-card reveal reveal-delay-2">
+		<div class="service-num">03</div>
+		<div class="service-icon">🏢</div>
+		<h3 class="service-name">法人サービス</h3>
+		<p class="service-desc">オフィス・店舗の定期装花、コーポレートギフト、イベント装飾など。法人のお客様もお気軽に。</p>
+	</div>
+	<div class="service-card reveal reveal-delay-3">
+		<div class="service-num">04</div>
+		<div class="service-icon">🌿</div>
+		<h3 class="service-name">フラワーレッスン</h3>
+		<p class="service-desc">初心者から上級者まで。少人数制のプライベートレッスンで、花と触れ合う喜びを学べます。</p>
+	</div>
+	</div>
+</div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+<div class="testimonials-inner">
+	<p class="section-label reveal">Customer Reviews</p>
+	<h2 class="section-title reveal reveal-delay-1">お客様の<br><em>喜びの声</em></h2>
+	<div class="testimonials-track">
+	<div class="testimonial-card reveal">
+		<div class="stars">★★★★★</div>
+		<p class="testimonial-text">結婚式のブーケをお願いしました。こちらの細かいイメージを汲み取ってくださり、理想以上の仕上がりに感動しました。</p>
+		<div class="testimonial-author">
+		<div class="author-avatar">S</div>
+		<div>
+			<div class="author-name">Sato Yuki</div>
+			<div class="author-meta">ウェディングブーケ — 2024.09</div>
+		</div>
+		</div>
+	</div>
+	<div class="testimonial-card reveal reveal-delay-1">
+		<div class="stars">★★★★★</div>
+		<p class="testimonial-text">母の誕生日に贈ったところ、「こんな素敵な花束はじめてもらった」と大変喜んでもらえました。次回もここでお願いします。</p>
+		<div class="testimonial-author">
+		<div class="author-avatar">T</div>
+		<div>
+			<div class="author-name">Tanaka Kenji</div>
+			<div class="author-meta">ブーケ — 2024.11</div>
+		</div>
+		</div>
+	</div>
+	<div class="testimonial-card reveal reveal-delay-2">
+		<div class="stars">★★★★★</div>
+		<p class="testimonial-text">会社のエントランス装花を毎週お願いしています。季節感があって、来客の方々にも好評です。センスが抜群です。</p>
+		<div class="testimonial-author">
+		<div class="author-avatar">M</div>
+		<div>
+			<div class="author-name">Miyamoto Haruka</div>
+			<div class="author-meta">法人サービス — 継続利用</div>
+		</div>
+		</div>
+	</div>
+	</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<div class="contact-inner">
+	<div class="contact-info">
+	<p class="section-label reveal">Get in Touch</p>
+	<h2 class="section-title reveal reveal-delay-1">お気軽に<br><em>ご相談ください</em></h2>
+	<p class="contact-body reveal reveal-delay-2">
+		ブーケのご注文、ウェディングのご相談、法人のお問い合わせなど、
+		どんな些細なことでもお気軽にご連絡ください。
+		担当者より 1〜2 営業日以内にご返信いたします。
+	</p>
+	<div class="contact-details">
+		<div class="contact-item reveal reveal-delay-1">
+		<div class="contact-icon">📍</div>
+		<div class="contact-item-text">
+			<strong>所在地</strong>
+			<span>〒150-0001<br>東京都渋谷区神宮前 1-1-1<br>表参道ビル 1F</span>
+		</div>
+		</div>
+		<div class="contact-item reveal reveal-delay-2">
+		<div class="contact-icon">🕐</div>
+		<div class="contact-item-text">
+			<strong>営業時間</strong>
+			<span>月〜金 10:00 – 19:00<br>土・日・祝 10:00 – 18:00</span>
+		</div>
+		</div>
+		<div class="contact-item reveal reveal-delay-3">
+		<div class="contact-icon">📞</div>
+		<div class="contact-item-text">
+			<strong>電話</strong>
+			<span>03-1234-5678</span>
+		</div>
+		</div>
+		<div class="contact-item reveal reveal-delay-4">
+		<div class="contact-icon">✉️</div>
+		<div class="contact-item-text">
+			<strong>メール</strong>
+			<span>info@fleur-shop.jp</span>
+		</div>
+		</div>
+	</div>
+	</div>
+
+	<div class="contact-form-wrap reveal reveal-delay-2">
+	<h3 class="form-title">お問い合わせフォーム</h3>
+	<form id="contact-form" novalidate>
+		<input type="text" name="website" style="display:none" tabindex="-1" autocomplete="off" />
+		<div class="form-row">
+		<div class="form-group">
+			<label for="name">お名前 <span style="color:var(--blush-deep)">*</span></label>
+			<input type="text" id="name" name="name" placeholder="山田 花子" required autocomplete="name" />
+			<div class="form-error" role="alert"></div>
+		</div>
+		<div class="form-group">
+			<label for="email">メールアドレス <span style="color:var(--blush-deep)">*</span></label>
+			<input type="email" id="email" name="email" placeholder="example@email.com" required autocomplete="email" />
+			<div class="form-error" role="alert"></div>
+		</div>
+		</div>
+		<div class="form-row">
+		<div class="form-group">
+			<label for="phone">電話番号</label>
+			<input type="tel" id="phone" name="phone" placeholder="03-1234-5678" autocomplete="tel" />
+			<div class="form-error" role="alert"></div>
+		</div>
+		<div class="form-group">
+			<label for="budget">ご予算</label>
+			<select id="budget" name="budget">
+			<option value="">選択してください</option>
+			<option value="〜¥5,000">〜¥5,000</option>
+			<option value="¥5,000〜¥10,000">¥5,000〜¥10,000</option>
+			<option value="¥10,000〜¥30,000">¥10,000〜¥30,000</option>
+			<option value="¥30,000〜¥100,000">¥30,000〜¥100,000</option>
+			<option value="¥100,000〜">¥100,000〜</option>
+			<option value="相談したい">相談したい</option>
+			</select>
+		</div>
+		</div>
+		<div class="form-group">
+		<label for="subject">お問い合わせ内容 <span style="color:var(--blush-deep)">*</span></label>
+		<select id="subject" name="subject" required>
+			<option value="">選択してください</option>
+			<option value="bouquet">ブーケ・フラワーアレンジメント</option>
+			<option value="wedding">ウェディング・ブライダル</option>
+			<option value="corporate">法人・企業へのご注文</option>
+			<option value="event">イベント装飾</option>
+			<option value="lesson">フラワーレッスン</option>
+			<option value="other">その他</option>
+		</select>
+		<div class="form-error" role="alert"></div>
+		</div>
+		<div class="form-group">
+		<label for="message">メッセージ <span style="color:var(--blush-deep)">*</span></label>
+		<textarea id="message" name="message" placeholder="ご要望・ご質問などをお書きください。ご希望の日程やイメージなども添えていただけると、よりスムーズにご対応できます。" required></textarea>
+		<div class="form-error" role="alert"></div>
+		</div>
+		<button type="submit" class="form-submit">送信する</button>
+	</form>
+	<div class="success-msg" role="status" aria-live="polite">
+		<div class="success-icon">🌸</div>
+		<h3>ありがとうございます</h3>
+		<p>お問い合わせを受け付けました。<br>1〜2 営業日以内にご返信いたします。</p>
+	</div>
+	</div>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+<div class="footer-inner">
+	<div class="footer-top">
+	<div class="footer-brand">
+		<div class="footer-logo">FLEUR<em>.</em></div>
+		<p class="footer-tagline">花が語る言葉を、あなたの大切な人へ。<br>東京・表参道のボタニカルフラワースタジオ。</p>
+		<div class="footer-social">
+		<a href="#" class="social-link" aria-label="Instagram">📷</a>
+		<a href="#" class="social-link" aria-label="Facebook">📘</a>
+		<a href="#" class="social-link" aria-label="LINE">💬</a>
+		</div>
+	</div>
+	<div>
+		<div class="footer-col-title">Navigation</div>
+		<ul class="footer-links">
+		<li><a href="#about">About Us</a></li>
+		<li><a href="#products">Products</a></li>
+		<li><a href="#services">Services</a></li>
+		<li><a href="#testimonials">Reviews</a></li>
+		<li><a href="#contact">Contact</a></li>
+		</ul>
+	</div>
+	<div>
+		<div class="footer-col-title">Services</div>
+		<ul class="footer-links">
+		<li><a href="#contact">ブーケ制作</a></li>
+		<li><a href="#contact">ウェディング</a></li>
+		<li><a href="#contact">法人サービス</a></li>
+		<li><a href="#contact">イベント装飾</a></li>
+		<li><a href="#contact">フラワーレッスン</a></li>
+		</ul>
+	</div>
+	<div>
+		<div class="footer-col-title">Hours</div>
+		<ul class="footer-links footer-hours">
+		<li><strong>月〜金</strong> 10:00 – 19:00</li>
+		<li><strong>土日祝</strong> 10:00 – 18:00</li>
+		<li style="margin-top:10px;color:rgba(255,255,255,0.3);font-size:0.78rem;">定休日：年末年始</li>
+		</ul>
+	</div>
+	</div>
+	<div class="footer-bottom">
+	<p class="footer-copy">&copy; <?=date ( 'Y' )?> <span>FLEUR</span> — All rights reserved.</p>
+	<div class="footer-legal">
+		<a href="#">プライバシーポリシー</a>
+		<a href="#">特定商取引法</a>
+		<a href="#">サイトマップ</a>
+	</div>
+	</div>
+</div>
+</footer>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
